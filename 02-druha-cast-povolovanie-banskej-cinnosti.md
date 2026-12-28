@@ -502,6 +502,15 @@ Ustanovenie sa obdobne uplatní aj pri nevyhradených nerastoch (§ 19 ods. 4). 
 
 Príklad: Organizácia podá žiadosť o rozšírenie lomu, ale rozhodnutie zo zisťovacieho konania ešte nie je právoplatné. Úrad konanie preruší a určí lehotu na predloženie právoplatného rozhodnutia; ak ho organizácia nepredloží, konanie zastaví.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/26/2021](https://obcan.justice.sk/content/public/item/93bc2951-1bea-4cf6-84f4-b1c40770825a) — 17. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-26-2021.md)
+  > „V tejto súvislosti kasačný súd tiež dodáva, že ak by došlo k predloženiu žiadosti o povolenie banskej činnosti - otvárky, prípravy a dobývania výhradného ložiska“
+  >
+  > „ešte počas vykonávania povolenej banskej činnosti“
+  >
+  > „teda zámer dobývať ložisko v dobývacom priestore Hradište by sa tým rozšíril na plochu väčšiu ako 5 ha, prvostupňový správny orgán je povinný podľa § 18f ods. 6 zákona č. 51/1988 Zb. zaslať návrh na začatie konania príslušnému orgánu podľa zákona č. 24/2006 Z.z.“
+
 #### PIATY ODDIEL — Činnosť vykonávaná banským spôsobom
 
 ### § 19 — Dobývanie ložiska nevyhradeného nerastu

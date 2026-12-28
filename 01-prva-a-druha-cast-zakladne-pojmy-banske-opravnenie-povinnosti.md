@@ -60,6 +60,11 @@ Systematicky treba § 2 čítať spolu s § 3: čo nie je banskou činnosťou, m
 
 Príklad: Spoločnosť dobýva dolomit na výhradnom ložisku a na mieste ho drví a triedi podľa frakcií. Dobývanie spadá pod písm. b), drvenie a triedenie ako úprava „v súvislosti s dobývaním“ pod písm. d) a odkalisko, do ktorého ukladá kaly z praní, pod písm. e).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/9/2024](https://obcan.justice.sk/content/public/item/70482dd3-06e4-4709-a72d-ccf755140634) — 22. 5. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-9-2024.md)
+  > „Kasačný súd zhodne s názorom správneho súdu uvádza, že pojem banská činnosť je definovaný v ustanovení § 2 písm. a) až h) zákona č. 51/1988 Zb. (kam patrí aj činnosť povolená napadnutými rozhodnutiami) - otvárka, príprava a dobývanie výhradných ložísk (písm. b). Ako je zrejmé z citovaného ustanovenia preprava vyťaženého nerastu nespadá pod banskú činnosť, pretože nie je uvedená v citovanom ustanovení zákona č. 51/1988 Zb. V danom prípade teda nejde o súčasť banskej činnosti. Posudzovanie tejto činnosti nebolo predmetom administratívneho konania a rozhodovania.“
+
 ### § 3 — Činnosť vykonávaná banským spôsobom
 
 **Znenie predpisu:**
@@ -93,6 +98,11 @@ Písmená d) až h) využívajú kvantitatívne prahy: podzemné priestory nad 2
 Väzby: banské oprávnenie sa vyžaduje len pre činnosť podľa § 3 písm. a) (okrem prieskumu nevyhradených nerastov), pozri § 4a ods. 1; pre ostatné písmená sa uplatní § 20 a ohlasovacia povinnosť podľa § 5a.
 
 Príklad: Zhotoviteľ tunela pre cestnú stavbu razí podzemný priestor s objemom niekoľko tisíc m³. Ide o činnosť podľa písm. d), ktorá podlieha ohláseniu obvodnému banskému úradu a jeho hlavnému dozoru, hoci nejde o ťažbu nerastu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/14/2024](https://obcan.justice.sk/content/public/item/fb1f85a6-3497-4c13-9e7e-5a30b0cea693) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-14-2024.md)
+  > „S ohľadom na zásadné dopady banskej činnosti (§ 2 zákona č. 51/1988 Zb.) a tiež činnosti vykonávanej banským spôsobom (§ 3 zákona č. 51/1988 Zb.) tak na anorganické zložky životného prostredia (atmosféra, hydrosféra, litosféra, pedosféra), ako aj organické zložky životného prostredia (biosféra) vrátane spoločenských vzťahov s tým súvisiacich, samotný zákon predpokladá, že takúto činnosť môže vykonávať len úzko špecializovaný subjekt - organizácia, teda právnická a fyzická osoba, ktorá v rámci podnikateľskej činnosti vykonáva banskú činnosť alebo činnosť vykonávanú banským spôsobom, prípadne inú činnosť upravenú zákonom. Takýmto subjektom vykonávanú úzko špecializovanú činnosť možno chápať predovšetkým vo vzťahu k racionálnemu využívaniu nerastného bohatstva, najmä pri geologickom prieskume, otvárke, príprave a dobývaní ložísk nerastov, úprave a zušľachťovaní nerastov vykonávanom v súvislosti s ich dobývaním, ako aj bezpečnosti prevádzky, ochrany pracovného prostredia a ochrany životného prostredia.“
 
 ### § 3a — Organizácia
 
@@ -307,6 +317,19 @@ Odsek 4 obsahuje dôvody, pre ktoré úrad **začne konanie o zrušení** opráv
 Odseky 7 a 8 prepájajú banské oprávnenie s právom na dobývanie výhradného ložiska podľa § 24 ods. 1 banského zákona. Zánikom alebo zrušením oprávnenia zaniká aj toto právo; úrad to organizácii písomne oznámi (okrem prípadov smrti a zrušenia právnickej osoby). Následne začne konanie o prevode dobývacieho priestoru na inú organizáciu na základe výberového konania podľa § 27a banského zákona. Ustanovenie tak zabezpečuje, aby ložisko nezostalo „blokované“ subjektom, ktorý už nemá spôsobilosť ho dobývať.
 
 Príklad: Organizácia tri roky nevykonáva činnosť podľa svojho oprávnenia na dobývanie nevyhradeného ložiska. Úrad začne konanie podľa ods. 4 písm. d) a oprávnenie zruší; organizácia môže o nové oprávnenie požiadať najskôr po troch rokoch.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/14/2024](https://obcan.justice.sk/content/public/item/fb1f85a6-3497-4c13-9e7e-5a30b0cea693) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-14-2024.md)
+  > „Zánikom banského oprávnenia, ktoré aj vo svetle záverov plynúcich z už vyššie spomenutého rozsudku najvyššieho správneho súdu z 27. októbra 2021, sp. zn. 10Sžk/15/2019 predstavuje základný hmotnoprávny predpoklad pre určenie dobývacieho priestoru, došlo k strate (zániku) aktívnej vecnej legitimácie“
+  >
+  > „Organizácii právo na dobývanie výhradného ložiska v dobývacom priestore zaniká zánikom banského oprávnenia (§ 4b ods. 7 zákona č. 51/1988 Zb.).“
+- *NSS SR* [10Sžk/15/2019](https://obcan.justice.sk/content/public/item/3cda79cb-fd6c-42fe-aa65-f4a19b01d563) — 27. 10. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžk-15-2019.md)
+  > „Vychádzajúc z uvedeného kasačný súd zdôrazňuje, že v danej veci za uvedeného skutkového stavu pri právnom nástupníctve v prípade žalobcu nedošlo k strate postavenia účastníka konania z titulu zániku banského oprávnenia a to z toho dôvodu, že žalobca ako právny nástupca vstúpil do procesného postavenia právneho predchodcu“
+  >
+  > „hoci aj banské oprávnenie zaniklo zrušením právnickej osoby, ktorej bolo vydané.“
+  >
+  > „Kasačný súd v danej súvislosti opäť zdôrazňuje, že je v rozpore so správnym poriadkom stratu banského oprávnenia spájať so stratou spôsobilosti byť účastníkom konania.“
 
 ### § 4c — Banský register
 
