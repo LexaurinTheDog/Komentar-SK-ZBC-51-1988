@@ -363,6 +363,13 @@ Odsek 3 delí register na **verejnú a neverejnú časť**. Neverejné sú osobn
 
 Odsek 4 zahŕňa do registra aj **zbierku listín** s odpismi vydaných oprávnení a ukladá obvodným banským úradom, aby sa vzájomne informovali o vydaných oprávneniach ku koncu kalendárneho roka. Keďže register vedú jednotlivé obvodné úrady, toto pravidlo zabezpečuje celoštátny prehľad. Ustanovenie súvisí aj s § 38a, ktorý upravuje spracúvanie osobných údajov orgánmi štátnej banskej správy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/14/2024](https://obcan.justice.sk/content/public/item/fb1f85a6-3497-4c13-9e7e-5a30b0cea693) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-14-2024.md)
+  > „Prvou je situácia, kedy navrhovateľ má banské oprávnenie [v materiálnom zmysle teda má spôsobilosť na výkon banskej činnosti (prípadne činnosti vykonávanej banským spôsobom)], avšak k návrhu na určenie dobývacieho priestoru nedoloží príslušné banské oprávnenie. Za takéto stavu podľa názoru najvyššieho správneho súdu pôjde o formálne pochybenie, ktoré možno dodatočne odstrániť.“
+  >
+  > „V tomto smere je potrebné odkázať na § 4c ods. 1 a 4 zákona č. 51/1988 Zb., podľa ktorých obvodný banský úrad vedie banský register … Z uvedeného je potom zrejmé, že pokiaľ by mal príslušný správny orgán z vlastnej činnosti preukázané, že navrhovateľ má banské oprávnenie, len ho nedopatrením nedoložil, nemožno takýto návrh bez ďalšieho zamietnuť, pretože v materiálnom zmysle mal spôsobilosť na výkon banskej činnosti.“
+
 #### TRETÍ ODDIEL — Základné podmienky banskej činnosti a činnosti vykonávanej banským spôsobom
 
 #### Povinnosti organizácií pri banskej činnosti a činnosti vykonávanej banským spôsobom

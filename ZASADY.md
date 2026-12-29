@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [51/1988 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1988/51/)
 
-Vyťažených bolo 5 judikatúrnych téz z 4 miestnych rozhodnutí.
+Vyťažených bolo 6 judikatúrnych téz z 4 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -34,6 +34,13 @@ Vyťažených bolo 5 judikatúrnych téz z 4 miestnych rozhodnutí.
   > „hoci aj banské oprávnenie zaniklo zrušením právnickej osoby, ktorej bolo vydané.“
   >
   > „Kasačný súd v danej súvislosti opäť zdôrazňuje, že je v rozpore so správnym poriadkom stratu banského oprávnenia spájať so stratou spôsobilosti byť účastníkom konania.“
+
+### [§ 4c — Banský register](01-prva-a-druha-cast-zakladne-pojmy-banske-opravnenie-povinnosti.md)
+
+- *NSS SR* [6Svk/14/2024](judikatura/NSS-SR-6Svk-14-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/fb1f85a6-3497-4c13-9e7e-5a30b0cea693)) — 25. 2. 2026, rozsudok, citovaná pasáž
+  > „Prvou je situácia, kedy navrhovateľ má banské oprávnenie [v materiálnom zmysle teda má spôsobilosť na výkon banskej činnosti (prípadne činnosti vykonávanej banským spôsobom)], avšak k návrhu na určenie dobývacieho priestoru nedoloží príslušné banské oprávnenie. Za takéto stavu podľa názoru najvyššieho správneho súdu pôjde o formálne pochybenie, ktoré možno dodatočne odstrániť.“
+  >
+  > „V tomto smere je potrebné odkázať na § 4c ods. 1 a 4 zákona č. 51/1988 Zb., podľa ktorých obvodný banský úrad vedie banský register … Z uvedeného je potom zrejmé, že pokiaľ by mal príslušný správny orgán z vlastnej činnosti preukázané, že navrhovateľ má banské oprávnenie, len ho nedopatrením nedoložil, nemožno takýto návrh bez ďalšieho zamietnuť, pretože v materiálnom zmysle mal spôsobilosť na výkon banskej činnosti.“
 
 ### [§ 18f — Osobitosti konania](02-druha-cast-povolovanie-banskej-cinnosti.md)
 
