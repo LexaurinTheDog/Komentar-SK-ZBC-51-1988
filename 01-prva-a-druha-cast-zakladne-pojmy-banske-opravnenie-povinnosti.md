@@ -65,6 +65,10 @@ Príklad: Spoločnosť dobýva dolomit na výhradnom ložisku a na mieste ho drv
 - *NSS SR* [1Svk/9/2024](https://obcan.justice.sk/content/public/item/70482dd3-06e4-4709-a72d-ccf755140634) — 22. 5. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-9-2024.md)
   > „Kasačný súd zhodne s názorom správneho súdu uvádza, že pojem banská činnosť je definovaný v ustanovení § 2 písm. a) až h) zákona č. 51/1988 Zb. (kam patrí aj činnosť povolená napadnutými rozhodnutiami) - otvárka, príprava a dobývanie výhradných ložísk (písm. b). Ako je zrejmé z citovaného ustanovenia preprava vyťaženého nerastu nespadá pod banskú činnosť, pretože nie je uvedená v citovanom ustanovení zákona č. 51/1988 Zb. V danom prípade teda nejde o súčasť banskej činnosti. Posudzovanie tejto činnosti nebolo predmetom administratívneho konania a rozhodovania.“
 
+**Likvidácia starých banských diel a bezpečnosť osôb.** V trestnej veci prijímania úplatkov si Najvyšší súd osvojil argumentáciu prokurátora k písmenu g). Pri likvidácii starých banských diel posudzoval povolenia banských orgánov spolu s nájmom pozemkov. Právo kontrolovať zabezpečenie ústí štôlní pred vstupom nepovolaných osôb vysvetľovalo, ako aj nájomná zmluva slúžila ochrane všeobecného záujmu.
+
+*NS SR, rozsudok zo dňa 19. 1. 2016, [2To/13/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=160542), ECLI:SK:NSSR:2016:9513100142.1.*
+
 ### § 3 — Činnosť vykonávaná banským spôsobom
 
 **Znenie predpisu:**
